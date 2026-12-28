@@ -109,7 +109,7 @@ function endJoke(reason) {
   clearTimeout(revealTimeout);
   document.body.classList.remove("flashA", "flashB", "escalateA", "escalateB");
   if (navigator.vibrate) navigator.vibrate(0);
-  box.innerHTML = `<h1 class="reveal">Żart 😅</h1><p>${reason}</p><p style="color:#a1a1aa;font-size:12px;">Zero plików usuniętych, zero wirusa, nic nie wysłano.</p>`;
+  box.innerHTML = `<h1 class="reveal">Kuba to żabi cwel</h1><p>${reason}</p><p style="color:#a1a1aa;font-size:12px;">Zero plików usuniętych, zero wirusa, nic nie wysłano.</p>`;
 }
 
 function triggerEscalation() {
@@ -138,7 +138,7 @@ function triggerEscalation() {
     if (navigator.vibrate) navigator.vibrate([220, 60, 220]);
   }, 300);
 
-  revealTimeout = setTimeout(() => endJoke("Kliknięcie Anuluj odpaliło tryb awaryjny — to nadal zwykły HTML."), 6500);
+  revealTimeout = setTimeout(() => endJoke("Kuba to cwel"), 6500);
 }
 
 function start() {
@@ -169,7 +169,7 @@ function start() {
       msgEl.textContent = "Finalizacja nadpisywania partycji /userdata...";
       addLog("[WAIT] Potwierdzanie kasowania sektorów...", "#f87171");
       siren(1200, 600);
-      holdTimeout = setTimeout(() => endJoke("Zawiesiło się na 99%, bo to zwykły HTML."), 5500);
+      holdTimeout = setTimeout(() => endJoke("Kuba to żabi głupi ryj"), 5500);
     }
   }, 420);
 }
